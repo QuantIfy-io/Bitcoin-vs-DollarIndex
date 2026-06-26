@@ -1,0 +1,15 @@
+{
+  "downloaded_at_utc": "2026-06-25T14:08:38.137433+00:00",
+  "source": "Massive.com",
+  "lookback_years": 2,
+  "window_start": "2024-06-25",
+  "window_end": "2026-06-25",
+  "btc_ticker": "X:BTCUSD",
+  "dollar_ticker": "UUP",
+  "dollar_label": "UUP (US Dollar Index ETF)",
+  "btc_rows": 731,
+  "dollar_rows": 501,
+  "panel_rows": 501,
+  "panel_start": "2024-06-25",
+  "panel_end": "2026-06-24"
+}
